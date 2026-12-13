@@ -1,0 +1,187 @@
+
+:root {
+  color-scheme: dark;
+  --background: #171525;
+  --card: #232137;
+  --accent: #c6f36b;
+  --text: #f7f5ff;
+  --muted: #aaa7bf;
+  --border: #3a3752;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.game {
+  width: 100%;
+  max-width: 560px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.eyebrow,
+.card-label {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 46px);
+  margin: 12px 0;
+  letter-spacing: -1.5px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 28px 24px;
+  min-height: 240px;
+}
+
+.description {
+  font-size: 25px;
+  line-height: 1.4;
+  font-weight: 650;
+  margin: 28px 0;
+}
+
+.hints {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 14px;
+  padding: 12px;
+  background: #2c2942;
+  border-radius: 10px;
+}
+
+.answer {
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
+  padding-top: 16px;
+}
+
+.answer-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 14px;
+}
+
+.answer-label {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.answer-value {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.hidden {
+  display: none;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.reveal-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.button {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
+  font-family: inherit;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.secondary {
+  color: var(--text);
+  background: var(--card);
+}
+
+.reveal {
+  color: var(--accent);
+  background: transparent;
+  border-color: var(--accent);
+}
+
+.primary {
+  background: var(--accent);
+  color: #171525;
+  border-color: var(--accent);
+  font-size: 17px;
+  padding: 18px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 380px) {
+  .card {
+    padding: 22px 18px;
+  }
+
+  .description {
+    font-size: 22px;
+  }
+
+  .button {
+    padding: 13px 10px;
+    font-size: 13px;
+  }
+}
