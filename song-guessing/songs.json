@@ -1,0 +1,93 @@
+
+[
+  {
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time",
+    "description": "Naine tahab, et keegi talle veel ühe korra helistaks, sest eelmine kord jäi kuidagi väheks.",
+    "hints": [
+      "Tegu on 90ndate lõpu pophitiga.",
+      "Laulu pealkirjas on juttu beebist."
+    ]
+  },
+  {
+    "artist": "Carly Rae Jepsen",
+    "title": "Call Me Maybe",
+    "description": "Naine annab võõrale inimesele oma telefoninumbri ja loodab, et too ei pea seda lihtsalt viisakusest vastu võtma.",
+    "hints": [
+      "2010ndate alguse pophitt.",
+      "Pealkirjas esineb telefonikõne."
+    ]
+  },
+  {
+    "artist": "Toto",
+    "title": "Africa",
+    "description": "Keegi soovib, et Aafrika kohal lõpuks vihma sajaks, sest tundub, et seal on sellest puudus.",
+    "hints": [
+      "Ansambel on pärit Ameerikast.",
+      "Laulu pealkiri on üks kontinent."
+    ]
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "I Don't Want to Miss a Thing",
+    "description": "Mees on nii armunud, et isegi magamine tundub talle aja raiskamisena.",
+    "hints": [
+      "Laul kõlas filmis Armageddon.",
+      "Pealkiri räägib millegi vahelejätmisest."
+    ]
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Blank Space",
+    "description": "Naine otsib uut romantilist ohvrit, kelle nime saaks oma märkmikusse kirjutada.",
+    "hints": [
+      "Laul ilmus 2014. aastal.",
+      "Pealkirjas on tühi ala."
+    ]
+  },
+  {
+    "artist": "Sixpence None the Richer",
+    "title": "Kiss Me",
+    "description": "Keegi üritab teist inimest veenda, et üks väike suudlus võiks kogu õhtu paremaks muuta.",
+    "hints": [
+      "Laul ilmus 1990ndatel.",
+      "Pealkiri koosneb kahest sõnast."
+    ]
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "It's My Life",
+    "description": "Mees teatab kõigile, et tema elu kuulub talle ja teiste soovitused võivad seekord ootama jääda.",
+    "hints": [
+      "Ansambel on tuntud rokkmuusika poolest.",
+      "Pealkiri algab sõnadega It's My."
+    ]
+  },
+  {
+    "artist": "Gloria Gaynor",
+    "title": "I Will Survive",
+    "description": "Naine lubab pärast suhte lõppu tõestada, et ta saab suurepäraselt hakkama ka ilma endise kaaslaseta.",
+    "hints": [
+      "Diskomuusika klassika.",
+      "Pealkiri räägib ellujäämisest."
+    ]
+  },
+  {
+    "artist": "The Beatles",
+    "title": "I Want to Hold Your Hand",
+    "description": "Keegi tahab väga teise inimese kätt hoida, aga ei ole veel kindel, kuidas seda viisakalt küsida.",
+    "hints": [
+      "Briti ansambel 1960ndatest.",
+      "Pealkirjas on juttu käest."
+    ]
+  },
+  {
+    "artist": "Destiny's Child",
+    "title": "Independent Women, Part I",
+    "description": "Naised selgitavad, et nad saavad ise hakkama nii arvete maksmise kui ka muu täiskasvanueluga.",
+    "hints": [
+      "Tegu on tüdrukutebändiga.",
+      "Pealkirjas on sõna Independent."
+    ]
+  }
+]
