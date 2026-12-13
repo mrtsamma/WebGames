@@ -4,6 +4,7 @@ const hintsElement = document.getElementById("hints");
 const answerElement = document.getElementById("answer");
 const artistElement = document.getElementById("artist");
 const titleElement = document.getElementById("title");
+const youtubeLink = document.getElementById("youtubeLink");
 
 const hintButton = document.getElementById("hintButton");
 const artistButton = document.getElementById("artistButton");
@@ -114,6 +115,13 @@ function render() {
 
   progressElement.textContent =
     `Laul ${currentIndex + 1} / ${shuffledSongs.length}`;
+
+  if (artistRevealed && titleRevealed && currentSong.youtubeUrl) {
+    youtubeLink.href = currentSong.youtubeUrl;
+    youtubeLink.classList.remove("hidden");
+  } else {
+    youtubeLink.classList.add("hidden");
+  }
 }
 
 async function init() {
