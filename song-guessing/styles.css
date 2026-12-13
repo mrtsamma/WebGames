@@ -108,6 +108,22 @@ h1 {
   font-weight: 700;
 }
 
+.youtube-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #c6f36b;
+  color: #171525;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.youtube-link.hidden {
+  display: none;
+}
+
 .hidden {
   display: none;
 }
