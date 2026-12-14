@@ -30,7 +30,7 @@ const translations = {
     loading: 'Laulude laadimine...', loadError: 'Laulude laadimine ebaõnnestus. Kontrolli, kas avasid mängu veebiserveri kaudu.',
     hint: 'Näita vihjet', artistButton: 'Näita artisti', titleButton: 'Näita pealkirja', answer: 'Näita vastust',
     remaining: 'Näita ülejäänud vastust', next: 'Järgmine laul', hintLabel: 'Vihje', song: 'Laul',
-    back: 'Muuda valikuid', finishedTitle: 'MÄNG LÄBI!', finishedHeading: 'Tubli töö!',
+    back: 'Sulge mäng', finishedTitle: 'MÄNG LÄBI!', finishedHeading: 'Tubli töö!',
     finishedText: 'Kõik valitud laulud on mängitud.', restart: 'Alusta uut mängu →',
     count: '{current} / {total}'
   },
@@ -43,7 +43,7 @@ const translations = {
     loading: 'Loading songs...', loadError: "Couldn't load the songs. Make sure you're opening the game through a web server.",
     hint: 'Reveal a hint', artistButton: 'Reveal artist', titleButton: 'Reveal title', answer: 'Reveal answer',
     remaining: 'Reveal the rest', next: 'Next song', hintLabel: 'Hint', song: 'Song',
-    back: 'Change settings', finishedTitle: 'GAME COMPLETE!', finishedHeading: 'Well played!',
+    back: 'Exit game', finishedTitle: 'GAME COMPLETE!', finishedHeading: 'Well played!',
     finishedText: 'You have played all the selected songs.', restart: 'Start a new game →',
     count: '{current} / {total}'
   }
