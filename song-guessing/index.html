@@ -22,37 +22,58 @@
       <p class="subtitle" data-i18n="subtitle">Kui hästi tunned tuntud laule?</p>
     </header>
 
-    <section class="card">
-      <div class="card-label" data-i18n="guess">ARVA ÄRA</div>
-      <p id="description" class="description">Laulude laadimine...</p>
-      <div id="hints" class="hints"></div>
-
-      <div id="answer" class="answer hidden">
-        <div class="answer-row">
-          <span class="answer-label" data-i18n="artist">Artist</span>
-          <span id="artist" class="answer-value"></span>
-        </div>
-        <div class="answer-row">
-          <span class="answer-label" data-i18n="title">Pealkiri</span>
-          <span id="title" class="answer-value"></span>
-        </div>
-        <a id="youtubeLink" class="youtube-link hidden" target="_blank" rel="noopener noreferrer">
-          ▶ <span data-i18n="listen">Kuula laulu YouTube'is</span>
-        </a>
-      </div>
+    <section id="setup" class="card setup-card">
+      <div class="card-label" data-i18n="setupTitle">ALUSTA MÄNGU</div>
+      <label class="setup-label" for="categorySelect" data-i18n="categoryLabel">Milliseid laule soovid?</label>
+      <select id="categorySelect" class="setup-select">
+        <option value="all" data-i18n="categoryAll">Kõik laulud</option>
+        <option value="et" data-i18n="categoryEt">Ainult Eesti laulud</option>
+        <option value="int" data-i18n="categoryInt">Ainult välismaa laulud</option>
+      </select>
+      <label class="setup-label" for="lengthSelect" data-i18n="lengthLabel">Mängu pikkus</label>
+      <select id="lengthSelect" class="setup-select"></select>
+      <p id="availableCount" class="available-count"></p>
+      <button id="startButton" class="button primary" data-i18n="start">Alusta mängu →</button>
     </section>
 
-    <section class="actions">
-      <button id="hintButton" class="button secondary">Näita vihjet (0/2)</button>
-      <div class="reveal-buttons">
-        <button id="artistButton" class="button secondary" data-i18n="artistButton">Näita artisti</button>
-        <button id="titleButton" class="button secondary" data-i18n="titleButton">Näita pealkirja</button>
-      </div>
-      <button id="answerButton" class="button reveal">Näita vastust</button>
-      <button id="nextButton" class="button primary">Järgmine laul <span aria-hidden="true">→</span></button>
+    <section id="gameArea" class="hidden">
+      <section class="card">
+        <div class="card-label" data-i18n="guess">ARVA ÄRA</div>
+        <p id="description" class="description"></p>
+        <div id="hints" class="hints"></div>
+        <div id="answer" class="answer hidden">
+          <div class="answer-row">
+            <span class="answer-label" data-i18n="artist">Artist</span>
+            <span id="artist" class="answer-value"></span>
+          </div>
+          <div class="answer-row">
+            <span class="answer-label" data-i18n="title">Pealkiri</span>
+            <span id="title" class="answer-value"></span>
+          </div>
+          <a id="youtubeLink" class="youtube-link hidden" target="_blank" rel="noopener noreferrer">
+            ▶ <span data-i18n="listen">Kuula laulu YouTube'is</span>
+          </a>
+        </div>
+      </section>
+      <section class="actions">
+        <button id="hintButton" class="button secondary">Näita vihjet (0/2)</button>
+        <div class="reveal-buttons">
+          <button id="artistButton" class="button secondary" data-i18n="artistButton">Näita artisti</button>
+          <button id="titleButton" class="button secondary" data-i18n="titleButton">Näita pealkirja</button>
+        </div>
+        <button id="answerButton" class="button reveal">Näita vastust</button>
+        <button id="nextButton" class="button primary">Järgmine laul <span aria-hidden="true">→</span></button>
+        <button id="backButton" class="button text-button" data-i18n="back">Muuda valikuid</button>
+      </section>
+      <footer><span id="progress"></span></footer>
     </section>
 
-    <footer><span id="progress"></span></footer>
+    <section id="finished" class="card finished-card hidden">
+      <div class="card-label" data-i18n="finishedTitle">MÄNG LÄBI!</div>
+      <h2 data-i18n="finishedHeading">Tubli töö!</h2>
+      <p data-i18n="finishedText">Kõik valitud laulud on mängitud.</p>
+      <button id="restartButton" class="button primary" data-i18n="restart">Alusta uut mängu →</button>
+    </section>
   </main>
 </body>
 </html>
