@@ -307,8 +307,8 @@
     "artist": "Michael Jackson",
     "title": "Billie Jean",
     "description": {
-      "et": "Tantsupõrandal liigub üks mees nii elegantselt, et kõnnitee tahab temalt stiilinõu küsida.",
-      "en": "One man moves so smoothly on the dance floor that the pavement wants to ask him for style tips."
+      "et": "Naine väidab, et jutustaja on tema lapse isa. Tema eitab seda nii kindlalt, et perekonnavaidlus saab endale bassikäigu.",
+      "en": "A woman claims the narrator is her child's father. He denies it so firmly that the family dispute gets its own bass line."
     },
     "hints": {
       "et": [
@@ -426,11 +426,11 @@
     },
     "hints": {
       "et": [
-        "Paul McCartney esitab selle ansambli ühe tuntuma ballaadi.",
+        "Jutustaja igatseb aega, mil kõik tundus lihtsam ja mured polnud veel kohale jõudnud.",
         "Pealkiri osutab päevale, mis on juba möödas."
       ],
       "en": [
-        "Paul McCartney performs one of the group's best-known ballads.",
+        "The narrator longs for a time when everything seemed simpler and troubles had not yet arrived.",
         "The title points to a day that has already passed."
       ]
     },
@@ -554,8 +554,8 @@
     "artist": "Guns N' Roses",
     "title": "Sweet Child O' Mine",
     "description": {
-      "et": "Armastuslaul algab kitarrikäiguga, mis võib panna ka õhukonditsioneeri kaasa noogutama.",
-      "en": "A love song begins with a guitar riff capable of making even the air conditioner nod along."
+      "et": "Jutustaja vaatab oma kallimat ja imestab, kuidas üks inimene suudab temas nii palju helgust ja nostalgiat tekitada.",
+      "en": "The narrator looks at someone he loves and wonders how one person can bring him so much joy and nostalgia."
     },
     "hints": {
       "et": [
@@ -654,11 +654,11 @@
     },
     "hints": {
       "et": [
-        "Endise biitli tuntud soololugu klaveriga.",
+        "Lugu pakub välja maailma, kus suured lahkhelid ja piirid enam inimesi ei lahuta.",
         "Pealkiri palub kasutada kujutlusvõimet."
       ],
       "en": [
-        "A famous piano-led solo song by a former Beatle.",
+        "The song imagines a world where divisions and borders no longer keep people apart.",
         "The title asks the listener to use their imagination."
       ]
     },
@@ -687,8 +687,8 @@
     "artist": "Fleetwood Mac",
     "title": "Dreams",
     "description": {
-      "et": "Lahkuminekust räägitakse rahulikult, nagu oleks bänd kogu draama jaoks juba koosoleku pidanud.",
-      "en": "A breakup is discussed calmly, as if the band already held a meeting about all the drama."
+      "et": "Üks armastaja ennustab, et lahku läinud paar tunneb teineteisest veel puudust, kuigi uhkus ei lase seda praegu tunnistada.",
+      "en": "One lover predicts the separated pair will miss each other, even if pride keeps them from admitting it now."
     },
     "hints": {
       "et": [
@@ -1110,11 +1110,11 @@
     },
     "hints": {
       "et": [
-        "Räppar kirjutas loo filmi 8 Mile jaoks.",
+        "Pingeline võimalus võib tulla vaid korra; selle kasutamata jätmine jääks kummitama.",
         "Pealkiri räägib hetke täielikust enda alla matmisest."
       ],
       "en": [
-        "The rapper wrote this for the film 8 Mile.",
+        "A high-pressure opportunity may come only once; letting it pass would haunt you.",
         "The title describes becoming completely absorbed in a moment."
       ]
     },
@@ -1314,8 +1314,8 @@
     "artist": "Bee Gees",
     "title": "Stayin' Alive",
     "description": {
-      "et": "Diskopõrandal püsimine muutub ellujäämiskursuseks, mida juhendab väga enesekindel falsett.",
-      "en": "Staying on the disco floor becomes a survival course taught by a very confident falsetto."
+      "et": "Suurlinna raskused ei murra jutustajat: ta pressib läbi kitsikuse, hoiab pea püsti ja annab alla alles siis, kui päevad otsa saavad.",
+      "en": "The city wears the narrator down, but he keeps pushing through, holding his head high and refusing to give in."
     },
     "hints": {
       "et": [
@@ -1960,8 +1960,8 @@
     "artist": "Daft Punk feat. Pharrell Williams",
     "title": "Get Lucky",
     "description": {
-      "et": "Robotid, kitarrist ja laulja lähevad öösel õnne otsima. Keegi võiks neile taskulambi anda.",
-      "en": "Robots, a guitarist, and a singer head out to find luck at night. Someone should give them a flashlight."
+      "et": "Kaks inimest kohtuvad öises linnas, tunnevad vastastikust tõmmet ja otsustavad vaadata, kas neil veab teineteise leidmisel.",
+      "en": "Two people meet in the night, feel drawn to each other, and decide to see whether luck will bring them together."
     },
     "hints": {
       "et": [
@@ -1998,8 +1998,8 @@
     "artist": "Avicii",
     "title": "Wake Me Up",
     "description": {
-      "et": "Elektrooniline tantsumuusika kohtub akustilise kitarriga ja äratuskell saab ootamatult refräänis osaleda.",
-      "en": "Electronic dance music meets acoustic guitar, and the alarm clock gets an unexpected role in the chorus."
+      "et": "Noor rändur tunnistab, et pole veel iseendaks saanud, ning loodab, et teekond aitab tal lõpuks oma koha leida.",
+      "en": "A young traveller admits he has not yet figured himself out and hopes the journey will help him find where he belongs."
     },
     "hints": {
       "et": [
@@ -2036,8 +2036,8 @@
     "artist": "New Order",
     "title": "Blue Monday",
     "description": {
-      "et": "Nädala algus saab elektroonilise rütmi, mis muudab isegi esmaspäevase kohvi klubimuusikaks.",
-      "en": "The start of the week gets an electronic beat that turns even Monday coffee into club music."
+      "et": "Jutustaja küsib haiget saanud armastajana, miks teine inimene teda niimoodi kohtles, ja taipab, et andis suhtes endast liiga palju.",
+      "en": "A hurt lover asks why they were treated this way and realises they gave too much of themselves to the relationship."
     },
     "hints": {
       "et": [
@@ -2131,8 +2131,8 @@
     "artist": "PSY",
     "title": "Gangnam Style",
     "description": {
-      "et": "Ratsutamist jäljendav tants vallutab maailma, kuigi hobune ise jääb videos nähtamatuks.",
-      "en": "A horse-riding dance takes over the world, although the horse itself never appears."
+      "et": "Jutustaja pilab jõukat elustiili, kus hommikul ollakse väärikas ja õhtul pööraselt enesekindel — vähemalt siis, kui keegi vaatab.",
+      "en": "The narrator pokes fun at a flashy lifestyle, dignified by day and wildly confident at night—at least when people are watching."
     },
     "hints": {
       "et": [
