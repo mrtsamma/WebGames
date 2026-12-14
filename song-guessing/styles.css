@@ -136,3 +136,17 @@ footer { text-align: center; margin-top: 22px; color: var(--muted); font-size: 1
   .description { font-size: 22px; }
   .button { padding: 13px 10px; font-size: 13px; }
 }
+
+
+/* Game setup */
+.setup-card { display: flex; flex-direction: column; gap: 12px; }
+.setup-label { color: var(--text); font-size: 14px; font-weight: 700; margin-top: 8px; }
+.setup-select {
+  width: 100%; padding: 14px 12px; border: 1px solid var(--border); border-radius: 10px;
+  background: #2c2942; color: var(--text); font: inherit; font-size: 15px;
+}
+.available-count { color: var(--muted); font-size: 13px; margin: 0 0 4px; }
+.finished-card { text-align: center; }
+.finished-card h2 { font-size: 28px; margin: 24px 0 8px; }
+.finished-card p { color: var(--muted); margin: 0 0 24px; }
+.text-button { color: var(--muted); background: transparent; }
