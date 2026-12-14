@@ -321,5 +321,145 @@
       ]
     },
     "youtubeUrl": "https://www.youtube.com/results?search_query=Onu+Bella+Ma+v%C3%B5tsin+viina"
+  },
+  {
+    "artist": "Anne Veski",
+    "title": "Roosiaia kuninganna",
+    "description": { "et": "Keegi kuulutab end lillepeenra valitsejaks. Aednikul palutakse kroonimise ajaks hekikäärid ära panna.", "en": "Someone declares herself ruler of the rose garden. The gardener is asked to put the hedge trimmers away for the coronation." },
+    "hints": { "et": ["Eesti estraadipop, mille täht on tuntud ka piiri taga.", "Pealkirjas kohtuvad lilled ja kuninglik amet."], "en": ["Estonian pop from a star also known beyond the country's borders.", "The title combines flowers with a royal job."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Anne+Veski+Roosiaia+kuninganna"
+  },
+  {
+    "artist": "Anne Veski",
+    "title": "Jätke võtmed väljapoole",
+    "description": { "et": "Ööseks jäetakse uks lukustamata, sest romantika ja turvaprotokoll pole alati samas meeskonnas.", "en": "The door is left unlocked for the night because romance and home security are apparently not on the same team." },
+    "hints": { "et": ["1980. aastate Eesti estraadihitt.", "Pealkiri palub midagi ukse taha jätta."], "en": ["An Estonian pop hit from the 1980s.", "The title asks someone to leave something by the door."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Anne+Veski+J%C3%A4tke+v%C3%B5tmed+v%C3%A4ljapoole"
+  },
+  {
+    "artist": "J.M.K.E.",
+    "title": "Tere, perestroika",
+    "description": { "et": "Punkbänd tervitab suurt poliitilist muutust umbes sama ettevaatlikult kui kass tolmuimejat.", "en": "A punk band greets a major political reform about as cautiously as a cat greets a vacuum cleaner." },
+    "hints": { "et": ["Eesti punkroki üks tuntumaid lugusid.", "Pealkiri tervitab Nõukogude aja reformide poliitikat."], "en": ["One of Estonian punk rock's best-known songs.", "The title greets a policy of reform from the Soviet era."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=JMKE+Tere+perestroika"
+  },
+  {
+    "artist": "Ruja",
+    "title": "Eile nägin ma Eestimaad",
+    "description": { "et": "Unenägu kodumaast on nii võimas, et äratuskell ei saa isegi sõna sekka öelda.", "en": "A dream about home is so vivid that even the alarm clock knows better than to interrupt." },
+    "hints": { "et": ["Eesti rokkklassika, mida esitas Urmas Alenderi juhitud ansambel.", "Pealkiri jutustab ühest nägemusest kodumaast."], "en": ["An Estonian rock classic performed by a band led by Urmas Alender.", "The title describes a vision of one's homeland."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Ruja+Eile+n%C3%A4gin+ma+Eestimaad"
+  },
+  {
+    "artist": "Vennaskond",
+    "title": "Pille-Riin",
+    "description": { "et": "Ühest tüdrukust saab punklaulu peategelane; kirjandustund ei osanud sellist kontrolltööd ette näha.", "en": "A girl becomes the subject of a punk song; literature class did not prepare anyone for this assignment." },
+    "hints": { "et": ["Eesti punkansambli tuntud lugu.", "Pealkiri on naisenimi, mis kõlab nagu tegelane lasteraamatust."], "en": ["A well-known song by an Estonian punk band.", "The title is a woman's name that sounds like a storybook character."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Vennaskond+Pille-Riin"
+  },
+  {
+    "artist": "Apelsin",
+    "title": "18. korrus",
+    "description": { "et": "Keegi elab nii kõrgel, et poekottide ülesvedu võiks olla omaette olümpiaala.", "en": "Someone lives so high up that carrying groceries there could qualify as an Olympic event." },
+    "hints": { "et": ["Eesti ansambli Apelsin tuntud estraadihitt.", "Pealkiri viitab ühele kortermaja korrusele."], "en": ["A popular song by the Estonian group Apelsin.", "The title points to a floor in an apartment building."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Apelsin+18.+korrus"
+  },
+  {
+    "artist": "Singer Vinger",
+    "title": "Massikommunikatsioon",
+    "description": { "et": "Meedia räägib kõigiga korraga, mis on tore seni, kuni keegi tahab lihtsalt rahus võileiba süüa.", "en": "The media speaks to everyone at once, which is fine until someone just wants to eat a sandwich in peace." },
+    "hints": { "et": ["Irooniline Eesti punkroki lugu.", "Pealkiri nimetab viisi, kuidas sõnumid jõuavad suure publikuni."], "en": ["An ironic Estonian punk-rock song.", "The title names a way messages reach a large audience."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Singer+Vinger+Massikommunikatsioon"
+  },
+  {
+    "artist": "Singer Vinger",
+    "title": "Ära jahtu",
+    "description": { "et": "Keegi palub teisel entusiasmi säilitada; toatermostaat pole seekord peamine mure.", "en": "Someone asks another person to keep their enthusiasm alive; the room thermostat is not the main concern." },
+    "hints": { "et": ["Eesti punkroki veteranide hoogne lugu.", "Pealkiri on lühike keeld või palve temperatuuri kohta."], "en": ["An energetic song by Estonian punk-rock veterans.", "The title is a short instruction about temperature."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Singer+Vinger+%C3%84ra+jahtu"
+  },
+  {
+    "artist": "Ultima Thule",
+    "title": "Liivimaa pastoraal",
+    "description": { "et": "Kohalik maastik saab oma rahuliku muusikalise postkaardi. Lambad võivad refräänis kaasa mõelda.", "en": "The local landscape gets a calm musical postcard. Sheep are welcome to hum along." },
+    "hints": { "et": ["Eesti bluusroki ansambel, mille nimi viitab müütilisele kaugele maale.", "Pealkiri kõlab nagu muusikaline pilt vanast Liivimaast."], "en": ["An Estonian blues-rock group named after a mythical distant land.", "The title sounds like a musical portrait of historic Livonia."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Ultima+Thule+Liivimaa+pastoraal"
+  },
+  {
+    "artist": "Metsatöll",
+    "title": "Vaid vaprust",
+    "description": { "et": "Siin kogutakse julgust suuremaks lahinguks, mitte ebamugavaks telefonikõneks hambaarstile.", "en": "This is about gathering courage for a grand struggle, not for an awkward call to the dentist." },
+    "hints": { "et": ["Eesti folk-metal'i lugu, kus kohtuvad pärimus ja rasked kitarrid.", "Pealkiri nimetab omadust, mida raskel hetkel vaja läheb."], "en": ["An Estonian folk-metal song blending tradition with heavy guitars.", "The title names a quality needed in difficult times."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Metsat%C3%B6ll+Vaid+vaprust"
+  },
+  {
+    "artist": "Trad.Attack!",
+    "title": "Sõit",
+    "description": { "et": "Rahvamuusika saab mootori alla ja kihutab minema, jättes vana tolmuse muuseumisildi maha.", "en": "Folk music gets an engine and speeds off, leaving its dusty museum label behind." },
+    "hints": { "et": ["Eesti pärimusmuusikat nüüdse heliga ühendav trio.", "Pealkiri tähendab teekonda ühest kohast teise."], "en": ["An Estonian trio mixing folk music with a modern sound.", "The title means travelling from one place to another."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Trad.Attack+S%C3%B5it"
+  },
+  {
+    "artist": "Ewert and The Two Dragons",
+    "title": "Good Man Down",
+    "description": { "et": "Üks inimene vajab tuge, sest ka kõige tublimal on vahel vaja muusikalist varuplaani.", "en": "Someone needs support, because even the most capable person sometimes needs a musical backup plan." },
+    "hints": { "et": ["Eesti indie-rokkbändi rahvusvaheliselt tuntud hitt.", "Pealkiri räägib inimesest, kes vajab taas jalule aitamist."], "en": ["An internationally known hit by an Estonian indie-rock band.", "The title describes someone who needs help getting back up."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Ewert+and+The+Two+Dragons+Good+Man+Down"
+  },
+  {
+    "artist": "Kerli",
+    "title": "Walking on Air",
+    "description": { "et": "Laulja tunneb end nii kergelt, et gravitatsioonile võiks saata ametliku kaebuse.", "en": "The singer feels so light that gravity may be receiving a formal complaint." },
+    "hints": { "et": ["Eesti laulja elektropopi läbimurdelaul.", "Pealkiri kirjeldab tunnet, nagu jalad ei puudutakski maad."], "en": ["A breakthrough electropop song by an Estonian singer.", "The title describes feeling as if your feet never touch the ground."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Kerli+Walking+on+Air"
+  },
+  {
+    "artist": "Elina Born & Stig Rästa",
+    "title": "Goodbye to Yesterday",
+    "description": { "et": "Kaks inimest jätavad minevikuga hüvasti. Minevik on ilmselt jätnud liiga palju häälsõnumeid.", "en": "Two people say farewell to the past. It has probably left far too many voice messages." },
+    "hints": { "et": ["Eesti duett, mis esindas riiki 2015. aasta Eurovisionil.", "Pealkiri soovitab eilse päeva seljataha jätta."], "en": ["An Estonian duet that represented the country at Eurovision in 2015.", "The title suggests leaving the previous day behind."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Elina+Born+Stig+R%C3%A4sta+Goodbye+to+Yesterday"
+  },
+  {
+    "artist": "Maarja-Liis Ilus & Ivo Linna",
+    "title": "Kaelakee hääl",
+    "description": { "et": "Armastuse märgil on lausa oma hääl. Ehtelaekas käib järelikult vilgas seltsielu.", "en": "A symbol of love apparently has a voice of its own. That jewellery box must have quite a social life." },
+    "hints": { "et": ["Eesti duett, mis jõudis Eurovisionil kuuendale kohale.", "Pealkirjas on ehe ja sellega seotud heli."], "en": ["An Estonian duet that placed sixth at Eurovision.", "The title combines a piece of jewellery with a sound."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Maarja-Liis+Ilus+Ivo+Linna+Kaelakee+h%C3%A4%C3%A4l"
+  },
+  {
+    "artist": "Põhja-Tallinn",
+    "title": "Meil on aega veel",
+    "description": { "et": "Keegi meenutab, et kiiret pole, kuigi kalendris on juba kolm meeldetuletust ja aku on 2%.", "en": "Someone insists there is no rush, despite three calendar alerts and a phone battery at two percent." },
+    "hints": { "et": ["Eesti kollektiiv, kus räpp kohtub meloodilise popiga.", "Pealkiri kinnitab, et tähtaeg pole veel päris käes."], "en": ["An Estonian group where rap meets melodic pop.", "The title insists the deadline has not quite arrived."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=P%C3%B5hja-Tallinn+Meil+on+aega+veel"
+  },
+  {
+    "artist": "Terminaator",
+    "title": "Carmen",
+    "description": { "et": "Romantiline draama saab rokkorkestri. Ooperi piletit pole vaja, aga tundeid jagub terve saalitäie jagu.", "en": "Romantic drama gets a rock-band soundtrack. No opera ticket required, but there are enough feelings for a full auditorium." },
+    "hints": { "et": ["Eesti rokkbändi Jaagup Kreemi juhitud lugu.", "Pealkiri jagab nime kuulsa ooperi peategelasega."], "en": ["A song by the Estonian rock band fronted by Jaagup Kreem.", "The title shares its name with the heroine of a famous opera."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Terminaator+Carmen"
+  },
+  {
+    "artist": "Smilers",
+    "title": "Tantsin sinuga taevas",
+    "description": { "et": "Tantsupõrand asub seekord pilvede kohal. Jalanõude ja gravitatsiooni pärast pole põhjust muretseda.", "en": "The dance floor is somewhere above the clouds. No need to worry about shoes or gravity." },
+    "hints": { "et": ["Eesti pop-rokkbändi romantiline hitt.", "Pealkiri viib tantsupartneri väga kõrgele."], "en": ["A romantic hit by an Estonian pop-rock band.", "The title takes a dance partner to a very high place."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Smilers+Tantsin+sinuga+taevas"
+  },
+  {
+    "artist": "Tanel Padar & The Sun",
+    "title": "Welcome to Estonia",
+    "description": { "et": "Kodumaa tervitab külalisi entusiastlikult, enne kui keegi jõuab ilmaennustust kontrollida.", "en": "The homeland welcomes visitors enthusiastically before anyone has time to check the weather forecast." },
+    "hints": { "et": ["Eesti rokkbändi ja Eurovisiooni võitjaga seotud laul.", "Pealkiri on ingliskeelne tervitus ühele Balti riigile."], "en": ["A song linked to an Estonian rock band and a Eurovision winner.", "The title is an English greeting to a Baltic country."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Tanel+Padar+The+Sun+Welcome+to+Estonia"
+  },
+  {
+    "artist": "Mait Maltis",
+    "title": "Mägede hääl",
+    "description": { "et": "Kaugelt kostab kutse, mida võib-olla tekitab loodus, võib-olla väga suure kajaga naaber.", "en": "A call echoes from afar; it could be nature, or a neighbour with an impressively large sound system." },
+    "hints": { "et": ["Eesti estraadilaulja tuntud esituses kõlav laul.", "Pealkirjas saavad kokku kõrgendikud ja heli."], "en": ["A song well known in the performance of an Estonian pop singer.", "The title brings together highlands and sound."] },
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Mait+Maltis+M%C3%A4gede+h%C3%A4%C3%A4l"
   }
 ]
