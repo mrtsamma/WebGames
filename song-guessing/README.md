@@ -4,7 +4,10 @@ Brauseris mängitav laulude äraarvamise mäng. Vali Eesti laulud, välismaa lau
 
 ## Käivitamine
 
-Mäng kasutab laulude JSON-faile `fetch`-iga, seega ava see kohaliku veebiserveri kaudu, mitte otse `index.html`-failina. Käivita projekti juurkaustas:
+Mängu saab käivitada kahel viisil:
+
+1. Ava [https://mrtsamma.github.io/WebGames/song-guessing/](https://mrtsamma.github.io/WebGames/song-guessing/).
+2. Käivita mäng kohaliku veebiserveri kaudu. Mäng kasutab laulude JSON-faile `fetch`-iga, seega ei piisa `index.html`-faili otse avamisest. Käivita projekti juurkaustas:
 
 ```sh
 cd song-guessing
