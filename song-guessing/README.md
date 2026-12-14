@@ -1,6 +1,6 @@
 # Lauluviktoriin
 
-Brauseris mängitav laulude äraarvamise mäng. Vali Eesti laulud, välismaa laulud või kõik laulud ning mängu pikkus. Iga loo puhul saad lugeda kirjeldust, avada kuni kaks vihjet ning näidata eraldi artisti, pealkirja või kogu vastust. Mängu ja vihjete keelt saab vahetada eesti ja inglise keele vahel.
+Brauseris mängitav laulude äraarvamise mäng. Vali Eesti laulud, välismaa laulud või kõik laulud ning mängu pikkus. Iga loo puhul saad lugeda kirjeldust, avada kuni kaks vihjet ning näidata eraldi artisti, pealkirja või kogu vastust. Mängu ja vihjete keelt saab vahetada eesti ja inglise keele vahel. Laulude kirjeldused on humoorikad kokkuvõtted või vahel ka otsetõlkelised kokkuvõtted.
 
 ## Käivitamine
 
