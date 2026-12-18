@@ -1,8 +1,24 @@
-# Lauluviktoriin
+# Lauluviktoriin (*Song Guessing Game*)
 
-Brauseris mängitav laulude äraarvamise mäng (kokku 120 laulu: Eesti laulud, välismaa hitid ja kombineeritud valik). Vali kategooria (Eesti laulud, välismaa laulud või kõik laulud) ning mängu pikkus. Iga loo puhul saad lugeda humoorikat kirjeldust, avada kuni kaks järk-järgult suunavat vihjet ning näidata eraldi artisti, pealkirja või kogu vastust. Mängu ja vihjete keelt saab vahetada eesti ja inglise keele vahel.
+Brauseripõhine lauluviktoriin, kus mängija peab kirjelduse ja järkjärguliste vihjete põhjal ära arvama õige loo.
 
-Kirjeldused on laulusõnade või loo sisu kuivalt naljakad ja kergelt iroonilised ümberjutustused, vältides laulusõnade otsetsitaate ja liiga ilmselgeid pealkirjasõnu. Esimene vihje annab uue konteksti või taustanurga, teine aga suunab juba selgemalt vastuse poole, ilma kirjeldust kordamata.
+## Mängureeglid ja sisuloome põhimõtted
+
+### 1. Kirjeldus (*description*)
+* Ühendab kogu laulu/sõnade üldise sisu ja situatsiooni **kuiva, iroonilise ning sünonüümidega** esitatud refrääninurgaga.
+* Annab mängijale esimese tervikliku pildi loo teemast ja meeleolust, ilma otsetsitaatide või liiga ilmselgete vihjeteta.
+
+### 2. 1. vihje (*hint 1*)
+* Tugineb **esimese salmi esimesele lausele/reale** (mitte sissejuhatusele ega refräänile, kui esimene salm algab mujalt).
+* On ümber sõnastatud sünonüümide ning kuiva ja iroonilise keelega – ilma otsetsitaadita.
+
+### 3. 2. vihje (*hint 2*)
+* Annab konkreetsema kontekstuaalse suunaviida (nt ajastu, pealkirja kujund või iseloomulik detail).
+* **Ei nimeta otse artisti ega bändiliikmete nimesid**, et pinge ja arvamisrõõm säiliksid.
+
+## Andmefailid
+* `songs_et.json` – eestikeelsete lugude andmestik.
+* `songs_int.json` – rahvusvaheliste / ingliskeelsete lugude andmestik.
 
 ## Käivitamine
 
@@ -31,8 +47,8 @@ Eesti laulud asuvad failis `songs_et.json` ja välismaa laulud failis `songs_int
     "en": "Song description in English."
   },
   "hints": {
-    "et": ["Esimene vihje (kontekst või taust).", "Teine vihje (selgem suunaviit)."],
-    "en": ["First hint (context or background).", "Second hint (clearer pointer)."]
+    "et": ["Esimene vihje", "Teine vihje"],
+    "en": ["First hint", "Second hint"]
   },
   "youtubeUrl": "[https://www.youtube.com/results?search_query=Esitaja+Pealkiri](https://www.youtube.com/results?search_query=Esitaja+Pealkiri)"
 }
