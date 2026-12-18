@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171525">
+  <link rel="icon" href="data:,">
+  <title>Joonista saboteur</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="header">
+      <div class="header-top">
+        <p class="eyebrow" data-i18n="eyebrow">SELTSKONNAMÄNG</p>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button class="language-button active" id="etButton" type="button" aria-pressed="true">ET</button>
+          <button class="language-button" id="enButton" type="button" aria-pressed="false">EN</button>
+        </div>
+      </div>
+      <h1 data-i18n="title">Joonista saboteur</h1>
+      <p class="subtitle" data-i18n="subtitle">Üks joon, üks salajane petis.</p>
+    </header>
+
+    <section class="card setup-card" id="setup">
+      <p class="card-label" data-i18n="setupLabel">ALUSTA MÄNGU</p>
+      <label class="setup-label" for="playerCount" data-i18n="playersLabel">Mängijate arv</label>
+      <select class="setup-select" id="playerCount">
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+
+      <label class="setup-label" for="gameVersion" data-i18n="versionLabel">Petise versioon</label>
+      <select class="setup-select" id="gameVersion">
+        <option value="different" data-i18n="differentVersion">Petis saab teistsuguse teema</option>
+        <option value="none" data-i18n="noWordVersion">Petis ei saa teemat</option>
+      </select>
+      <p class="setup-note" data-i18n="setupNote">Mängige samal ekraanil. Andke seade mängijalt järgmisele.</p>
+      <button class="button primary" id="startButton" type="button" data-i18n="start">Alusta mängu →</button>
+    </section>
+
+    <section class="card pass-card hidden" id="passPhase" aria-live="polite">
+      <p class="card-label" data-i18n="passLabel">SALAJANE SÕNA</p>
+      <h2 id="passHeading"></h2>
+      <p class="muted" data-i18n="passInstructions">Anna seade ainult sellele mängijale. Teised ei tohi ekraani vaadata.</p>
+      <div class="secret-card hidden" id="secretCard">
+        <p class="secret-role" id="secretRole"></p>
+        <p class="secret-word" id="secretWord"></p>
+      </div>
+      <button class="button primary" id="showWordButton" type="button" data-i18n="showWord">Näita minu sõna</button>
+      <button class="button primary hidden" id="hideWordButton" type="button" data-i18n="hideAndNext">Nägin, peida ja järgmine →</button>
+    </section>
+
+    <section class="card drawing-card hidden" id="drawPhase">
+      <p class="card-label" data-i18n="drawLabel">ÜHINE JOONISTUS</p>
+      <h2 id="drawHeading"></h2>
+      <p class="muted" data-i18n="drawInstructions">Joonista üks katkematu joon. Sõnadega suunata ei tohi.</p>
+      <canvas id="drawingCanvas" aria-label="Shared drawing area"></canvas>
+      <p class="draw-progress" id="drawProgress" aria-live="polite"></p>
+      <button class="button primary" id="nextDrawerButton" type="button" disabled data-i18n="doneDrawing">Joon valmis – järgmine mängija →</button>
+    </section>
+
+    <section class="card vote-card hidden" id="votePhase">
+      <p class="card-label" data-i18n="voteLabel">HÄÄLETAMINE</p>
+      <h2 data-i18n="voteTitle">Kes oli petis?</h2>
+      <p class="muted" data-i18n="voteInstructions">Arutage omavahel ja valige koos üks kahtlusalune.</p>
+      <label class="setup-label" for="suspectSelect" data-i18n="suspectLabel">Meie kahtlusalune</label>
+      <select class="setup-select" id="suspectSelect"></select>
+      <button class="button primary" id="revealButton" type="button" data-i18n="reveal">Avalda petis</button>
+    </section>
+
+    <section class="card result-card hidden" id="resultPhase" aria-live="polite">
+      <p class="card-label" data-i18n="resultLabel">MÄNG LÄBI</p>
+      <h2 data-i18n="resultTitle">Petis oli...</h2>
+      <p class="result-name" id="impostorResult"></p>
+      <p class="result-feedback" id="voteFeedback"></p>
+      <p class="result-words" id="wordResult"></p>
+      <button class="button primary" id="restartButton" type="button" data-i18n="restart">Mängi uuesti →</button>
+    </section>
+  </main>
+</body>
+</html>
