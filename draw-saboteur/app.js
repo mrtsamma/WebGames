@@ -11,7 +11,7 @@ const translations = {
     drawLabel: 'ÜHINE JOONISTUS', drawHeading: 'Mängija {player}, joonista üks joon', drawInstructions: 'Joonista üks katkematu joon. Sõnadega suunata ei tohi.',
     drawProgress: '{done} / {total} joont valmis', doneDrawing: 'Joon valmis – järgmine mängija →',
     voteLabel: 'HÄÄLETAMINE', voteTitle: 'Kes oli petis?', voteInstructions: 'Arutage omavahel ja valige koos üks kahtlusalune.',
-    suspectLabel: 'Meie kahtlusalune', playerOption: 'Mängija {player}', reveal: 'Avalda petis',
+    suspectLabel: 'Meie kahtlusalune', playerOption: 'Mängija {player}', reveal: 'Viska välja',
     resultLabel: 'MÄNG LÄBI', resultTitle: 'Petis oli...', correctVote: 'Õige pakkumine! Leidsid petise üles.',
     wrongVote: 'Vale pakkumine – petis pääses seekord.', normalWord: 'Ühise teemana oli „{word}“.',
     differentWord: 'Petise teema oli „{word}“.', noImpostorWord: 'Petisele teemat ei antud.',
@@ -32,7 +32,7 @@ const translations = {
     drawLabel: 'SHARED DRAWING', drawHeading: 'Player {player}, draw one line', drawInstructions: 'Draw one continuous line. No verbal hints or talking.',
     drawProgress: '{done} / {total} lines drawn', doneDrawing: 'Line done – next player →',
     voteLabel: 'VOTE', voteTitle: 'Who was the imposter?', voteInstructions: 'Discuss together and choose one suspect.',
-    suspectLabel: 'Our suspect', playerOption: 'Player {player}', reveal: 'Reveal the imposter',
+    suspectLabel: 'Our suspect', playerOption: 'Player {player}', reveal: 'Eliminate',
     resultLabel: 'GAME OVER', resultTitle: 'The imposter was...', correctVote: 'Correct guess! You found the imposter.',
     wrongVote: 'Wrong guess — the imposter got away this time.', normalWord: 'The shared topic was “{word}”.',
     differentWord: 'The imposter’s topic was “{word}”.', noImpostorWord: 'The imposter was given no topic.',
@@ -58,7 +58,92 @@ const topicPairs = [
   [['Loss', 'Tuletorn'], ['Castle', 'Lighthouse']],
   [['Seenevihm', 'Vikerkaar'], ['Rainstorm', 'Rainbow']],
   [['Dinosaurused', 'Draakon'], ['Dinosaurs', 'Dragon']],
-  [['Piknik', 'Sünnipäev'], ['Picnic', 'Birthday']]
+  [['Piknik', 'Sünnipäev'], ['Picnic', 'Birthday']],
+  [['Õun', 'Banaan'], ['Apple', 'Banana']],
+  [['Mägi', 'Meri'], ['Mountain', 'Sea']],
+  [['Raamat', 'Ajaleht'], ['Book', 'Newspaper']],
+  [['Kuu', 'Päike'], ['Moon', 'Sun']],
+  [['Kell', 'Kalender'], ['Clock', 'Calendar']],
+  [['Kohv', 'Tee'], ['Coffee', 'Tea']],
+  [['Pliiats', 'Pintsel'], ['Pencil', 'Paintbrush']],
+  [['Jalgpall', 'Korvpall'], ['Soccer', 'Basketball']],
+  [['Elevant', 'Kaelkirjak'], ['Elephant', 'Giraffe']],
+  [['Hunt', 'Rebane'], ['Wolf', 'Fox']],
+  [['Karu', 'Hirv'], ['Bear', 'Deer']],
+  [['Kana', 'Part'], ['Chicken', 'Duck']],
+  [['Haamer', 'Kruvikeeraja'], ['Hammer', 'Screwdriver']],
+  [['Auto', 'Jalgratas'], ['Car', 'Bicycle']],
+  [['Sild', 'Tunnel'], ['Bridge', 'Tunnel']],
+  [['Telk', 'Haagissuvila'], ['Tent', 'Camper']],
+  [['Päästerõngas', 'Paat'], ['Lifebuoy', 'Boat']],
+  [['Lumelaud', 'Suusad'], ['Snowboard', 'Skis']],
+  [['Lõke', 'Kamin'], ['Bonfire', 'Fireplace']],
+  [['Porgand', 'Kapsas'], ['Carrot', 'Cabbage']],
+  [['Maasikas', 'Mustikas'], ['Strawberry', 'Blueberry']],
+  [['Arbuus', 'Melon'], ['Watermelon', 'Melon']],
+  [['Kuuvarjutus', 'Virmalised'], ['Lunar eclipse', 'Northern lights']],
+  [['Saar', 'Poolsaar'], ['Island', 'Peninsula']],
+  [['Palee', 'Muuseum'], ['Palace', 'Museum']],
+  [['Kroon', 'Müts'], ['Crown', 'Hat']],
+  [['Tass', 'Kann'], ['Cup', 'Pitcher']],
+  [['Mikrofon', 'Kõlar'], ['Microphone', 'Speaker']],
+  [['Käekell', 'Taskukell'], ['Wristwatch', 'Pocket watch']],
+  [['Maal', 'Skulptuur'], ['Painting', 'Sculpture']],
+  [['Kino', 'Teater'], ['Cinema', 'Theater']],
+  [['Postkast', 'Telefon'], ['Mailbox', 'Telephone']],
+  [['Madrats', 'Diivan'], ['Mattress', 'Sofa']],
+  [['Jõgi', 'Järv'], ['River', 'Lake']],
+  [['Vihmavari', 'Vihmakeep'], ['Umbrella', 'Raincoat']],
+  [['Võti', 'Lukk'], ['Key', 'Lock']],
+  [['Uks', 'Aken'], ['Door', 'Window']],
+  [['Särk', 'Püksid'], ['Shirt', 'Trousers']],
+  [['Saabas', 'Sandaal'], ['Boot', 'Sandal']],
+  [['Kindad', 'Sall'], ['Gloves', 'Scarf']],
+  [['Vann', 'Dušš'], ['Bathtub', 'Shower']],
+  [['Seep', 'Šampoon'], ['Soap', 'Shampoo']],
+  [['Hambahari', 'Hambapasta'], ['Toothbrush', 'Toothpaste']],
+  [['Külmkapp', 'Mikrolaineahi'], ['Refrigerator', 'Microwave']],
+  [['Lusikas', 'Kahvel'], ['Spoon', 'Fork']],
+  [['Taldrik', 'Kauss'], ['Plate', 'Bowl']],
+  [['Pann', 'Pott'], ['Frying pan', 'Cooking pot']],
+  [['Juust', 'Või'], ['Cheese', 'Butter']],
+  [['Piim', 'Mahl'], ['Milk', 'Juice']],
+  [['Sool', 'Suhkur'], ['Salt', 'Sugar']],
+  [['Sibul', 'Küüslauk'], ['Onion', 'Garlic']],
+  [['Kartul', 'Tomat'], ['Potato', 'Tomato']],
+  [['Viinamari', 'Apelsin'], ['Grape', 'Orange']],
+  [['Virsik', 'Ploom'], ['Peach', 'Plum']],
+  [['Sidrun', 'Laim'], ['Lemon', 'Lime']],
+  [['Ananass', 'Kookospähkel'], ['Pineapple', 'Coconut']],
+  [['Hai', 'Vaal'], ['Shark', 'Whale']],
+  [['Kaheksajalg', 'Meduus'], ['Octopus', 'Jellyfish']],
+  [['Pingviin', 'Paabulind'], ['Penguin', 'Peacock']],
+  [['Öökull', 'Kotkas'], ['Owl', 'Eagle']],
+  [['Kilpkonn', 'Konn'], ['Turtle', 'Frog']],
+  [['Tiiger', 'Lõvi'], ['Tiger', 'Lion']],
+  [['Siga', 'Lehm'], ['Pig', 'Cow']],
+  [['Lammas', 'Kits'], ['Sheep', 'Goat']],
+  [['Ahv', 'Koala'], ['Monkey', 'Koala']],
+  [['Sipelgas', 'Ämblik'], ['Ant', 'Spider']],
+  [['Sääsk', 'Kärbes'], ['Mosquito', 'Fly']],
+  [['Madu', 'Sisalik'], ['Snake', 'Lizard']],
+  [['Hüljes', 'Merilõvi'], ['Seal', 'Sea lion']],
+  [['Rott', 'Hiir'], ['Rat', 'Mouse']],
+  [['Sebra', 'Ninasarvik'], ['Zebra', 'Rhinoceros']],
+  [['Kaktus', 'Palm'], ['Cactus', 'Palm tree']],
+  [['Roos', 'Tulp'], ['Rose', 'Tulip']],
+  [['Tamm', 'Kask'], ['Oak', 'Birch']],
+  [['Leht', 'Oks'], ['Leaf', 'Branch']],
+  [['Päikesetõus', 'Päikeseloojang'], ['Sunrise', 'Sunset']],
+  [['Pilv', 'Udu'], ['Cloud', 'Fog']],
+  [['Äike', 'Lumesadu'], ['Thunderstorm', 'Snowfall']],
+  [['Orkaan', 'Tornaado'], ['Hurricane', 'Tornado']],
+  [['Rand', 'Mets'], ['Beach', 'Forest']],
+  [['Juga', 'Koobas'], ['Waterfall', 'Cave']],
+  [['Püramiid', 'Pilvelõhkuja'], ['Pyramid', 'Skyscraper']],
+  [['Garaaž', 'Parkla'], ['Garage', 'Parking lot']],
+  [['Kirves', 'Saag'], ['Axe', 'Saw']],
+  [['Akordion', 'Trumm'], ['Accordion', 'Drum']]
 ];
 
 const $ = (id) => document.getElementById(id);
@@ -85,8 +170,9 @@ let players = 0;
 let impostors = [];
 let version = 'different';
 let paperMode = false;
-let sharedWord = '';
-let impostorWord = '';
+let selectedTopic = null;
+let sharedWordIndex = 0;
+let impostorWordIndex = 1;
 let passPlayer = 0;
 let revealedPlayer = -1;
 let guessedPlayer = -1;
@@ -107,9 +193,14 @@ function text(key, values = {}) {
   );
 }
 
+function topicWord(index) {
+  return selectedTopic[language === 'et' ? 0 : 1][index];
+}
+
 function showSection(sectionId) {
   sections.forEach((section) => section.classList.toggle('hidden', section.id !== sectionId));
   $('endGameButton').classList.toggle('hidden', sectionId === 'setup' || sectionId === 'resultPhase');
+  document.querySelector('.game').classList.toggle('drawing-mode', sectionId === 'drawPhase');
 }
 
 function setLanguage(nextLanguage) {
@@ -148,8 +239,8 @@ function renderSecret() {
     secretRole.textContent = text('yourWord');
   }
   secretWord.textContent = isImpostor
-    ? (hasDifferentWord ? impostorWord : text('noWord'))
-    : sharedWord;
+    ? (hasDifferentWord ? topicWord(impostorWordIndex) : text('noWord'))
+    : topicWord(sharedWordIndex);
   secretCard.classList.remove('hidden');
   showWordButton.classList.add('hidden');
   hideWordButton.classList.remove('hidden');
@@ -172,12 +263,9 @@ function startGame() {
   roundStrokes = [];
   currentStroke = null;
   const pairIndex = Math.floor(Math.random() * topicPairs.length);
-  const pair = topicPairs[pairIndex];
-  const reversePair = Math.random() < 0.5;
-  const wordIndex = language === 'et' ? 0 : 1;
-  [sharedWord, impostorWord] = reversePair
-    ? [pair[wordIndex][1], pair[wordIndex][0]]
-    : pair[wordIndex];
+  selectedTopic = topicPairs[pairIndex];
+  sharedWordIndex = Math.random() < 0.5 ? 1 : 0;
+  impostorWordIndex = 1 - sharedWordIndex;
   passHeading.textContent = text('passHeading', { player: 1 });
   secretCard.classList.add('hidden');
   showWordButton.classList.remove('hidden');
@@ -191,8 +279,8 @@ function renderPlayerWord() {
   passHeading.textContent = text('passHeading', { player });
   secretRole.textContent = text('yourWord');
   secretWord.textContent = isImpostor
-    ? (version === 'different' ? impostorWord : text('noWord'))
-    : sharedWord;
+    ? (version === 'different' ? topicWord(impostorWordIndex) : text('noWord'))
+    : topicWord(sharedWordIndex);
 }
 
 function beginDrawing(preserveDrawing = false) {
@@ -260,7 +348,7 @@ function pointFromEvent(event) {
 function updateDrawUI() {
   drawHeading.textContent = text('drawHeading', { player: currentDrawer + 1 });
   drawProgress.textContent = text('drawProgress', { done: roundDrawn, total: drawingOrder.length });
-  nextDrawerButton.disabled = currentStroke !== null;
+  nextDrawerButton.disabled = currentStroke !== null || !roundStrokes[drawingOrder[drawingTurn]];
 }
 
 function populateSuspects() {
@@ -302,8 +390,8 @@ function renderResult() {
     voteFeedback.textContent = text(wasImpostor ? 'correctVote' : 'wrongVote');
     wordResult.classList.remove('hidden');
     wordResult.textContent = [
-      text('normalWord', { word: sharedWord }),
-      version === 'different' ? text('differentWord', { word: impostorWord }) : text('noImpostorWord')
+      text('normalWord', { word: topicWord(sharedWordIndex) }),
+      version === 'different' ? text('differentWord', { word: topicWord(impostorWordIndex) }) : text('noImpostorWord')
     ].join(' ');
     $('restartButton').classList.remove('hidden');
     $('continueRoundButton').classList.add('hidden');
