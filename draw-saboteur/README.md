@@ -1,4 +1,4 @@
-# Joonista saboteur
+# Joonistav sabatöör
 
 Seltskonnamäng, kus mängijad joonistavad kordamööda ühist pilti ning püüavad välja selgitada, kes on petis.
 
