@@ -18,6 +18,8 @@
           <button class="language-button active" id="etButton" type="button" aria-pressed="true">ET</button>
           <button class="language-button" id="enButton" type="button" aria-pressed="false">EN</button>
         </div>
+        <button class="rules-button" id="rulesButton" type="button" data-i18n="rules">Reeglid</button>
+        <button class="end-game-button hidden" id="endGameButton" type="button" data-i18n="endGame">Lõpeta mäng</button>
       </div>
       <h1 data-i18n="title">Joonista saboteur</h1>
       <p class="subtitle" data-i18n="subtitle">Üks joon, üks salajane petis.</p>
@@ -42,6 +44,10 @@
         <option value="different" data-i18n="differentVersion">Petis saab teistsuguse teema</option>
         <option value="none" data-i18n="noWordVersion">Petis ei saa teemat</option>
       </select>
+      <label class="toggle-row" for="paperMode">
+        <span data-i18n="paperMode">Joonistan paberil</span>
+        <input id="paperMode" type="checkbox" role="switch">
+      </label>
       <p class="setup-note" data-i18n="setupNote">Mängige samal ekraanil. Andke seade mängijalt järgmisele.</p>
       <button class="button primary" id="startButton" type="button" data-i18n="start">Alusta mängu →</button>
     </section>
@@ -77,13 +83,22 @@
     </section>
 
     <section class="card result-card hidden" id="resultPhase" aria-live="polite">
-      <p class="card-label" data-i18n="resultLabel">MÄNG LÄBI</p>
-      <h2 data-i18n="resultTitle">Petis oli...</h2>
+      <p class="card-label" id="resultLabel" data-i18n="resultLabel">MÄNG LÄBI</p>
+      <h2 id="resultTitle" data-i18n="resultTitle">Petis oli...</h2>
       <p class="result-name" id="impostorResult"></p>
       <p class="result-feedback" id="voteFeedback"></p>
       <p class="result-words" id="wordResult"></p>
+      <button class="button primary hidden" id="continueRoundButton" type="button" data-i18n="continueRound">Järgmine joonistusring →</button>
       <button class="button primary" id="restartButton" type="button" data-i18n="restart">Mängi uuesti →</button>
     </section>
   </main>
+
+  <dialog class="rules-dialog" id="rulesDialog">
+    <div class="rules-header">
+      <h2 data-i18n="rulesTitle">Reeglid</h2>
+      <button class="dialog-close" id="closeRulesButton" type="button" aria-label="Sulge">×</button>
+    </div>
+    <div id="rulesContent"></div>
+  </dialog>
 </body>
 </html>
