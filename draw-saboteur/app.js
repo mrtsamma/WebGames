@@ -200,6 +200,7 @@ function topicWord(index) {
 function showSection(sectionId) {
   sections.forEach((section) => section.classList.toggle('hidden', section.id !== sectionId));
   $('endGameButton').classList.toggle('hidden', sectionId === 'setup' || sectionId === 'resultPhase');
+  document.querySelector('.game').classList.toggle('drawing-mode', sectionId === 'drawPhase');
 }
 
 function setLanguage(nextLanguage) {
@@ -347,7 +348,7 @@ function pointFromEvent(event) {
 function updateDrawUI() {
   drawHeading.textContent = text('drawHeading', { player: currentDrawer + 1 });
   drawProgress.textContent = text('drawProgress', { done: roundDrawn, total: drawingOrder.length });
-  nextDrawerButton.disabled = currentStroke !== null;
+  nextDrawerButton.disabled = currentStroke !== null || !roundStrokes[drawingOrder[drawingTurn]];
 }
 
 function populateSuspects() {

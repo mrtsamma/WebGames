@@ -195,9 +195,19 @@ h2 { margin: 12px 0; font-size: clamp(24px, 6vw, 32px); }
 .result-feedback, .result-words { color: var(--muted); line-height: 1.6; }
 .result-words { margin-bottom: 24px; }
 .result-card .button + .button { margin-top: 10px; }
+.drawing-mode .header { margin-bottom: 8px; }
+.drawing-mode .header h1,
+.drawing-mode .header .subtitle,
+.drawing-mode .header .eyebrow,
+.drawing-mode .drawing-card > .card-label { display: none; }
+.drawing-mode .drawing-card { padding: 14px; }
+.drawing-mode .drawing-card .muted { margin-bottom: 8px; }
+.drawing-mode #drawingCanvas { height: min(68vh, 560px); min-height: 280px; }
 
 @media (max-width: 480px) {
   body { padding: 20px 12px; }
   .card { padding: 22px 18px; }
   #drawingCanvas { min-height: 200px; }
+  .drawing-mode .drawing-card { padding: 12px; }
+  .drawing-mode #drawingCanvas { height: 62vh; min-height: 280px; }
 }
