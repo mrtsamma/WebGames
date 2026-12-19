@@ -1,15 +1,16 @@
 const translations = {
   et: {
-    eyebrow: 'SELTSKONNAMÄNG', title: 'Joonista saboteur', subtitle: 'Üks joon, üks salajane petis.',
+    eyebrow: 'SELTSKONNAMÄNG', title: 'Joonistav sabatöör', subtitle: 'Üks joon, üks salajane petis.',
     setupLabel: 'ALUSTA MÄNGU', playersLabel: 'Mängijate arv', versionLabel: 'Petise versioon',
     differentVersion: 'Petis saab teistsuguse teema', noWordVersion: 'Petis ei saa teemat',
     setupNote: 'Mängige samal ekraanil. Andke seade mängijalt järgmisele.', start: 'Alusta mängu →', endGame: 'Lõpeta mäng',
-    rules: 'Reeglid', paperMode: 'Joonistan paberil', rulesTitle: 'Mängureeglid',
+    rules: 'Reeglid', fullscreen: 'Täisekraan', exitFullscreen: 'Välju täisekraanist',
+    paperMode: 'Joonistan paberil', rulesTitle: 'Mängureeglid',
     passLabel: 'SALAJANE SÕNA', passHeading: 'Mängija {player}, sinu kord', passInstructions: 'Anna seade ainult sellele mängijale. Teised ei tohi ekraani vaadata.',
     showWord: 'Näita minu sõna', hideAndNext: 'Nägin, peida ja järgmine →',
     yourWord: 'Sinu sõna on', youAreImpostor: 'Sina oled petis!', noWord: 'Sulle ei antud teemat.',
     drawLabel: 'ÜHINE JOONISTUS', drawHeading: 'Mängija {player}, joonista üks joon', drawInstructions: 'Joonista üks katkematu joon. Sõnadega suunata ei tohi.',
-    drawProgress: '{done} / {total} joont valmis', doneDrawing: 'Joon valmis – järgmine mängija →',
+    drawProgress: '{done} / {total} joont valmis', drawToContinue: 'Joonista midagi jätkamiseks', doneDrawing: 'Joon valmis – järgmine mängija →',
     voteLabel: 'HÄÄLETAMINE', voteTitle: 'Kes oli petis?', voteInstructions: 'Arutage omavahel ja valige koos üks kahtlusalune.',
     suspectLabel: 'Meie kahtlusalune', playerOption: 'Mängija {player}', reveal: 'Viska välja',
     resultLabel: 'MÄNG LÄBI', resultTitle: 'Petis oli...', correctVote: 'Õige pakkumine! Leidsid petise üles.',
@@ -21,16 +22,17 @@ const translations = {
     continueVote: 'Jätka hääletusega →', eliminatedLabel: 'HÄÄLETUSE TULEMUS'
   },
   en: {
-    eyebrow: 'PARTY GAME', title: 'Draw the Saboteur', subtitle: 'One line, one secret imposter.',
+    eyebrow: 'PARTY GAME', title: 'Drawing Saboteur', subtitle: 'One line, one secret imposter.',
     setupLabel: 'SET UP THE GAME', playersLabel: 'Number of players', versionLabel: 'Imposter version',
     differentVersion: 'Imposter gets a different topic', noWordVersion: 'Imposter gets no topic',
     setupNote: 'Play on one screen. Pass the device from player to player.', start: 'Start game →', endGame: 'End game',
-    rules: 'Rules', paperMode: 'I will draw on paper', rulesTitle: 'Game rules',
+    rules: 'Rules', fullscreen: 'Fullscreen', exitFullscreen: 'Exit fullscreen',
+    paperMode: 'I will draw on paper', rulesTitle: 'Game rules',
     passLabel: 'SECRET WORD', passHeading: 'Player {player}, your turn', passInstructions: 'Pass the device to this player only. Everyone else, look away.',
     showWord: 'Show my word', hideAndNext: 'Seen it, hide and pass →',
     yourWord: 'Your word is', youAreImpostor: 'You are the imposter!', noWord: 'You were not given a topic.',
     drawLabel: 'SHARED DRAWING', drawHeading: 'Player {player}, draw one line', drawInstructions: 'Draw one continuous line. No verbal hints or talking.',
-    drawProgress: '{done} / {total} lines drawn', doneDrawing: 'Line done – next player →',
+    drawProgress: '{done} / {total} lines drawn', drawToContinue: 'Draw something to continue', doneDrawing: 'Line done – next player →',
     voteLabel: 'VOTE', voteTitle: 'Who was the imposter?', voteInstructions: 'Discuss together and choose one suspect.',
     suspectLabel: 'Our suspect', playerOption: 'Player {player}', reveal: 'Eliminate',
     resultLabel: 'GAME OVER', resultTitle: 'The imposter was...', correctVote: 'Correct guess! You found the imposter.',
@@ -197,6 +199,14 @@ function topicWord(index) {
   return selectedTopic[language === 'et' ? 0 : 1][index];
 }
 
+function updateFullscreenButton() {
+  const button = $('fullscreenButton');
+  const supported = Boolean(document.documentElement.requestFullscreen && document.exitFullscreen);
+  button.disabled = !supported;
+  button.textContent = text(document.fullscreenElement ? 'exitFullscreen' : 'fullscreen');
+  button.setAttribute('aria-pressed', String(Boolean(document.fullscreenElement)));
+}
+
 function showSection(sectionId) {
   sections.forEach((section) => section.classList.toggle('hidden', section.id !== sectionId));
   $('endGameButton').classList.toggle('hidden', sectionId === 'setup' || sectionId === 'resultPhase');
@@ -206,6 +216,7 @@ function showSection(sectionId) {
 function setLanguage(nextLanguage) {
   language = nextLanguage;
   document.documentElement.lang = language;
+  document.title = text('title');
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     element.textContent = text(element.dataset.i18n);
   });
@@ -213,6 +224,7 @@ function setLanguage(nextLanguage) {
   $('enButton').classList.toggle('active', language === 'en');
   $('etButton').setAttribute('aria-pressed', String(language === 'et'));
   $('enButton').setAttribute('aria-pressed', String(language === 'en'));
+  updateFullscreenButton();
   const activeSection = sections.find((section) => !section.classList.contains('hidden'));
   if (activeSection && activeSection.id !== 'setup') {
     renderDynamicPhase();
@@ -348,7 +360,9 @@ function pointFromEvent(event) {
 function updateDrawUI() {
   drawHeading.textContent = text('drawHeading', { player: currentDrawer + 1 });
   drawProgress.textContent = text('drawProgress', { done: roundDrawn, total: drawingOrder.length });
-  nextDrawerButton.disabled = currentStroke !== null || !roundStrokes[drawingOrder[drawingTurn]];
+  const lineComplete = Boolean(roundStrokes[drawingOrder[drawingTurn]]);
+  nextDrawerButton.disabled = currentStroke !== null || !lineComplete;
+  nextDrawerButton.textContent = text(lineComplete ? 'doneDrawing' : 'drawToContinue');
 }
 
 function populateSuspects() {
@@ -409,6 +423,18 @@ function finishVote() {
 
 $('etButton').addEventListener('click', () => setLanguage('et'));
 $('enButton').addEventListener('click', () => setLanguage('en'));
+$('fullscreenButton').addEventListener('click', async () => {
+  try {
+    if (document.fullscreenElement) {
+      await document.exitFullscreen();
+    } else {
+      await document.documentElement.requestFullscreen();
+    }
+  } catch (error) {
+    console.error('Could not toggle fullscreen mode.', error);
+  }
+});
+document.addEventListener('fullscreenchange', updateFullscreenButton);
 $('startButton').addEventListener('click', startGame);
 showWordButton.addEventListener('click', () => {
   revealedPlayer = passPlayer;

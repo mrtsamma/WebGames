@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171525">
   <link rel="icon" href="data:,">
-  <title>Joonista saboteur</title>
+  <title>Joonistav sabatöör</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -18,10 +18,11 @@
           <button class="language-button active" id="etButton" type="button" aria-pressed="true">ET</button>
           <button class="language-button" id="enButton" type="button" aria-pressed="false">EN</button>
         </div>
+        <button class="rules-button" id="fullscreenButton" type="button" data-i18n="fullscreen">Täisekraan</button>
         <button class="rules-button" id="rulesButton" type="button" data-i18n="rules">Reeglid</button>
         <button class="end-game-button hidden" id="endGameButton" type="button" data-i18n="endGame">Lõpeta mäng</button>
       </div>
-      <h1 data-i18n="title">Joonista saboteur</h1>
+      <h1 data-i18n="title">Joonistav sabatöör</h1>
       <p class="subtitle" data-i18n="subtitle">Üks joon, üks salajane petis.</p>
     </header>
 
@@ -70,7 +71,7 @@
       <p class="muted" data-i18n="drawInstructions">Joonista üks katkematu joon. Sõnadega suunata ei tohi.</p>
       <canvas id="drawingCanvas" aria-label="Shared drawing area"></canvas>
       <p class="draw-progress" id="drawProgress" aria-live="polite"></p>
-      <button class="button primary" id="nextDrawerButton" type="button" disabled data-i18n="doneDrawing">Joon valmis – järgmine mängija →</button>
+      <button class="button primary" id="nextDrawerButton" type="button" disabled data-i18n="drawToContinue">Joonista midagi jätkamiseks</button>
     </section>
 
     <section class="card vote-card hidden" id="votePhase">

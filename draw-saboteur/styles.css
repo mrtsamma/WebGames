@@ -149,7 +149,7 @@ h2 { margin: 12px 0; font-size: clamp(24px, 6vw, 32px); }
   background: #2c2942;
   color: var(--text);
 }
-.vote-card .setup-select { padding-block: 18px; }
+.vote-card .setup-select { margin-block: 12px; }
 .setup-note, .muted { font-size: 14px; line-height: 1.6; }
 .setup-note { margin: 2px 0 4px; }
 .button {
